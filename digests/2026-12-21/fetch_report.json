@@ -4,64 +4,64 @@
     {
       "id": "redjournal_inpress",
       "ok": true,
-      "entries": 171,
-      "kept": 11,
+      "entries": 176,
+      "kept": 5,
       "via": "direct"
     },
     {
       "id": "redjournal_current",
       "ok": true,
-      "entries": 220,
-      "kept": 11,
+      "entries": 225,
+      "kept": 5,
       "via": "direct"
     },
     {
       "id": "pro_inpress",
       "ok": true,
       "entries": 115,
-      "kept": 4,
+      "kept": 0,
       "via": "direct"
     },
     {
       "id": "pro_current",
       "ok": true,
       "entries": 146,
-      "kept": 4,
+      "kept": 0,
       "via": "direct"
     },
     {
       "id": "greenjournal_inpress",
       "ok": true,
-      "entries": 11,
-      "kept": 5,
+      "entries": 5,
+      "kept": 2,
       "via": "direct"
     },
     {
       "id": "advances_radonc",
       "ok": true,
-      "entries": 54,
-      "kept": 4,
+      "entries": 51,
+      "kept": 1,
       "via": "direct"
     },
     {
       "id": "clinical_oncology_rcr",
       "ok": true,
-      "entries": 34,
-      "kept": 1,
+      "entries": 35,
+      "kept": 2,
       "via": "direct"
     },
     {
       "id": "brachytherapy",
       "ok": true,
-      "entries": 19,
-      "kept": 3,
+      "entries": 25,
+      "kept": 7,
       "via": "direct"
     },
     {
       "id": "semin_radonc",
       "ok": true,
-      "entries": 23,
-      "kept": 23,
+      "entries": 24,
+      "kept": 24,
       "via": "direct"
     },
     {
@@ -74,64 +74,64 @@
     {
       "id": "phiro",
       "ok": true,
-      "entries": 53,
-      "kept": 53,
+      "entries": 58,
+      "kept": 58,
       "via": "direct"
     },
     {
       "id": "med_phys",
       "ok": true,
-      "entries": 23,
-      "kept": 7,
+      "entries": 8,
+      "kept": 8,
       "via": "direct"
     },
     {
       "id": "jco",
       "ok": true,
-      "entries": 120,
-      "kept": 120,
+      "entries": 95,
+      "kept": 82,
       "via": "direct"
     },
     {
       "id": "jco_op",
       "ok": true,
-      "entries": 289,
-      "kept": 261,
+      "entries": 295,
+      "kept": 267,
       "via": "direct"
     },
     {
       "id": "lancet_oncology",
       "ok": true,
-      "entries": 21,
+      "entries": 26,
       "kept": 5,
       "via": "direct"
     },
     {
       "id": "nejm",
       "ok": true,
-      "entries": 58,
-      "kept": 6,
+      "entries": 54,
+      "kept": 7,
       "via": "direct"
     },
     {
       "id": "jama_oncology",
       "ok": true,
-      "entries": 7,
-      "kept": 7,
+      "entries": 10,
+      "kept": 8,
       "via": "direct"
     },
     {
       "id": "jama",
       "ok": true,
-      "entries": 22,
-      "kept": 4,
+      "entries": 17,
+      "kept": 2,
       "via": "direct"
     },
     {
       "id": "annals_oncology",
       "ok": true,
-      "entries": 62,
-      "kept": 4,
+      "entries": 55,
+      "kept": 6,
       "via": "direct"
     },
     {
@@ -144,15 +144,15 @@
     {
       "id": "cancer_acs",
       "ok": true,
-      "entries": 10,
-      "kept": 10,
+      "entries": 24,
+      "kept": 14,
       "via": "direct"
     },
     {
       "id": "ca_cancer_j_clin",
       "ok": true,
-      "entries": 7,
-      "kept": 1,
+      "entries": 9,
+      "kept": 2,
       "via": "direct"
     },
     {
@@ -166,49 +166,49 @@
       "id": "nature_medicine",
       "ok": true,
       "entries": 8,
-      "kept": 3,
+      "kept": 0,
       "via": "direct"
     },
     {
       "id": "nature_cancer",
       "ok": true,
       "entries": 8,
-      "kept": 8,
+      "kept": 7,
       "via": "direct"
     },
     {
       "id": "bjc",
       "ok": true,
       "entries": 8,
-      "kept": 8,
+      "kept": 0,
       "via": "direct"
     },
     {
       "id": "ejc_inpress",
       "ok": true,
-      "entries": 6,
-      "kept": 0,
+      "entries": 13,
+      "kept": 8,
       "via": "direct"
     },
     {
       "id": "esmo_open",
       "ok": true,
-      "entries": 39,
-      "kept": 39,
+      "entries": 47,
+      "kept": 47,
       "via": "direct"
     },
     {
       "id": "lancet",
       "ok": true,
-      "entries": 72,
-      "kept": 6,
+      "entries": 74,
+      "kept": 4,
       "via": "direct"
     },
     {
       "id": "eur_urol_inpress",
       "ok": true,
-      "entries": 97,
-      "kept": 15,
+      "entries": 108,
+      "kept": 13,
       "via": "direct"
     },
     {
@@ -221,78 +221,78 @@
     {
       "id": "oral_oncology",
       "ok": true,
-      "entries": 60,
-      "kept": 60,
+      "entries": 33,
+      "kept": 33,
       "via": "direct"
     },
     {
       "id": "jto",
       "ok": true,
-      "entries": 85,
-      "kept": 6,
+      "entries": 89,
+      "kept": 8,
       "via": "direct"
     },
     {
       "id": "lancet_haematology",
       "ok": true,
-      "entries": 4,
+      "entries": 7,
       "kept": 4,
       "via": "direct"
     },
     {
       "id": "neuro_oncology",
       "ok": true,
-      "entries": 3,
-      "kept": 3,
+      "entries": 2,
+      "kept": 2,
       "via": "direct"
     },
     {
       "id": "gyn_onc",
       "ok": true,
-      "entries": 29,
+      "entries": 38,
       "kept": 0,
       "via": "direct"
     },
     {
       "id": "the_breast",
       "ok": true,
-      "entries": 31,
-      "kept": 0,
+      "entries": 33,
+      "kept": 2,
       "via": "direct"
     },
     {
       "id": "npj_breast_cancer",
       "ok": true,
       "entries": 8,
-      "kept": 4,
+      "kept": 8,
       "via": "direct"
     },
     {
       "id": "clinical_breast_cancer",
       "ok": true,
-      "entries": 32,
-      "kept": 2,
+      "entries": 31,
+      "kept": 1,
       "via": "direct"
     },
     {
       "id": "breast_cancer_res_treat",
       "ok": true,
       "entries": 20,
-      "kept": 4,
+      "kept": 2,
       "via": "direct"
     },
     {
       "id": "j_breast_imaging",
       "ok": true,
       "entries": 2,
-      "kept": 2,
+      "kept": 1,
       "via": "direct"
     },
     {
       "id": "lancet_digital_health",
       "ok": true,
-      "entries": 30,
-      "kept": 5,
+      "entries": 15,
+      "kept": 0,
       "via": "direct"
     },
     {
@@ -306,7 +306,7 @@
       "id": "medrxiv_oncology",
       "ok": true,
       "entries": 30,
-      "kept": 9,
+      "kept": 20,
       "via": "direct"
     },
     {
@@ -348,7 +348,7 @@
       "id": "fda_press",
       "ok": true,
       "entries": 20,
-      "kept": 0,
+      "kept": 1,
       "via": "direct"
     },
     {
@@ -370,36 +370,36 @@
     {
       "id": "rt_all",
       "ok": true,
-      "count": 172
+      "count": 104
     },
     {
       "id": "radonc_journals",
       "ok": true,
-      "count": 157
+      "count": 87
     },
     {
       "id": "top_journals_onc",
       "ok": true,
-      "count": 108
+      "count": 77
     },
     {
       "id": "ai_medicine",
       "ok": true,
-      "count": 45
+      "count": 39
     },
     {
       "id": "screening",
       "ok": true,
-      "count": 6
+      "count": 7
     },
     {
       "id": "breast",
       "ok": true,
-      "count": 25
+      "count": 18
     }
   ],
-  "items_fetched": 1306,
-  "already_seen": 243,
+  "items_fetched": 1091,
+  "already_seen": 242,
   "carried_over": 0,
   "candidates": 160,
   "sources_ok": 57
